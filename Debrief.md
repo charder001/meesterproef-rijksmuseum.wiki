@@ -24,14 +24,16 @@ Alle mensen die het het Rijksmuseum willen bezoeken en online hun ticket bestell
 
 
 **Hoofdvraag/design challenge**
+
 Hoe kunnen we een toegankelijke manier creëren om tickets te boeken voor een bezoek aan het Rijksmuseum?
 
 **Deelvragen**
-Met welke doelgroepen moeten we rekening houden?
-Hoe creëren we een toegankelijke interface voor deze doelgroepen?
-Welke technologieën komen kijken bij het creëren van een toegankelijke interface?
-Wat is de huidige orderstraat situatie? Wat kan er verbeterd worden?
-Hoe gaan we het eindproduct testen?
+
+* Met welke doelgroepen moeten we rekening houden?
+* Hoe creëren we een toegankelijke interface voor deze doelgroepen?
+* Welke technologieën komen kijken bij het creëren van een toegankelijke interface?
+* Wat is de huidige orderstraat situatie? Wat kan er verbeterd worden?
+* Hoe gaan we het eindproduct testen?
 
 **Hygiene regels**
 * Elke week een meeting/ demo showcase + vragen via slack 
