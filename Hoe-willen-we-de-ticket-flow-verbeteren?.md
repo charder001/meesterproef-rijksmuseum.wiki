@@ -11,3 +11,5 @@ De huidige orderstraat is niet toegankjelijk/bruikbaar voor iedereen. Wij willen
 * Breadcrumbs
 
 * Pre-fill bepaalde opties afhankelijk van waar de user in de orderstraat komt
+
+* Next/previous altijd in beeld
