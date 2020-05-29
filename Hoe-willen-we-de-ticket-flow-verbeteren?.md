@@ -1,4 +1,4 @@
-**De huidige orderstraat is niet toegankjelijk/bruikbaar voor iedereen.**
+# De huidige orderstraat is niet toegankjelijk/bruikbaar voor iedereen.
 
 Wij willen de huidige situatie op de volgende punten verbeteren:
 
@@ -22,4 +22,8 @@ Wij willen de huidige situatie op de volgende punten verbeteren:
 
 * Datepicker uit elkaar trekken: het huidige jaar word prefilled, met mogelijkheid om het volgende jaar ook te selecteren wanneer tickets beschikbaar zijn. Verder word de maand en de dag een apart scherm, dit maakt het makkelijker voor mensen met een beperking om de datum te selecteren (vermoeden we) omdat het element groter gemaakt kan worden en hierdoor andere input manieren mogelijk beter ondersteund worden.
 
+We hebben deze aanpak laten vallen omdat dit veel onnodige stappen veroorzaakte, en het moeilijker maakt om later de datum aan te passen.
+
 * Op de dag selectie komt een preview met welke activiteiten die dagen beschikbaar zijn.
+
+We hebben dit anders opgelost door men eerst de datum te laten kiezen en dan een overzicht van activiteiten te krijgen. Indien een tour niet beschikbaar is, willen we data laten zien waarop deze wel beschikbaar is en de mogelijkheid geven aan de gebruiker om deze snel te selecteren.
