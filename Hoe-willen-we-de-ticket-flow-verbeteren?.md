@@ -7,3 +7,5 @@ De huidige orderstraat is niet toegankjelijk/bruikbaar voor iedereen. Wij willen
 * Op de dag selectie komt een preview met welke activiteiten die dagen beschikbaar zijn.
 
 * Kosten overzicht aan het eind, om de gebruiker niet te veel informatie te geven tijdens het order proces.
+
+* Breadcrumbs
