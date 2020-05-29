@@ -9,3 +9,5 @@ De huidige orderstraat is niet toegankjelijk/bruikbaar voor iedereen. Wij willen
 * Kosten overzicht aan het eind, om de gebruiker niet te veel informatie te geven tijdens het order proces.
 
 * Breadcrumbs
+
+* Pre-fill bepaalde opties afhankelijk van waar de user in de orderstraat komt
