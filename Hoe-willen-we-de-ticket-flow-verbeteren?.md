@@ -27,3 +27,7 @@ We hebben deze aanpak laten vallen omdat dit veel onnodige stappen veroorzaakte,
 * Op de dag selectie komt een preview met welke activiteiten die dagen beschikbaar zijn.
 
 We hebben dit anders opgelost door men eerst de datum te laten kiezen en dan een overzicht van activiteiten te krijgen. Indien een tour niet beschikbaar is, willen we data laten zien waarop deze wel beschikbaar is en de mogelijkheid geven aan de gebruiker om deze snel te selecteren.
+
+* Aan de hand van leeftijd bepaalde tickets weergeven
+
+Dit word altijd lastig i.v.m. uitzonderingen op verwachtingen, en het feit dat men dan de leeftijd moet weten van iedereen waar hij/zij voor boekt.
