@@ -27,6 +27,14 @@ Wij willen de huidige situatie op de volgende punten verbeteren:
 
 [https://www.w3.org/TR/wai-aria-practices-1.1/](aria guidelines)
 
+* hoe werkt de flow over de telefoon?
+
+* Pre-fill aan de hand van verschillende entry points
+
+* Skip to content misschien niet, moet getest worden
+
+* Laat mensen vantevoren kiezen of ze op datum of ticket willen beginnen
+
 ## Legacy goals
 
 * Datepicker uit elkaar trekken: het huidige jaar word prefilled, met mogelijkheid om het volgende jaar ook te selecteren wanneer tickets beschikbaar zijn. Verder word de maand en de dag een apart scherm, dit maakt het makkelijker voor mensen met een beperking om de datum te selecteren (vermoeden we) omdat het element groter gemaakt kan worden en hierdoor andere input manieren mogelijk beter ondersteund worden.
