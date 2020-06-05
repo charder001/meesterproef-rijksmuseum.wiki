@@ -21,7 +21,9 @@ Wij willen de huidige situatie op de volgende punten verbeteren:
 
 * Datepicker alleen met text field te bedienen, zonder rigid format
 
-[Designing The Perfect Date And Time Picker- Vitaly Friedman](https://www.smashingmagazine.com/2017/07/designing-perfect-date-time-picker/)
+
+
+[[Designing The Perfect Date And Time Picker- Vitaly Friedman](https://www.smashingmagazine.com/2017/07/designing-perfect-date-time-picker/)]
 
 * skip to content
 
