@@ -27,7 +27,7 @@ Wij willen de huidige situatie op de volgende punten verbeteren:
 
 * skip to content
 
-[https://www.w3.org/TR/wai-aria-practices-1.1/](aria guidelines)
+[Aria guidelines](https://www.w3.org/TR/wai-aria-practices-1.1/)
 
 * hoe werkt de flow over de telefoon?
 
