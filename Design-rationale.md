@@ -1,1 +1,0 @@
-# Design Rationale: Rijksmuseum-Ticketflow
