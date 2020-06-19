@@ -14,3 +14,11 @@ Iedereen moet een ticket kunnen bestellen. Dit houdt in dat mensen met en zonder
 
 ## Design challange
 Hoe kunnen we een toegankelijke manier creëren om tickets te boeken voor een bezoek aan het Rijksmuseum?
+
+## Oplossingen
+### Flow navigeerbaar met toetsenbord
+### Aria labels voor screen readers
+### Minder acties per pagina = minder cognitieve lading
+### Datepickers kunnen beter
+### Flow moet 100% tabbaar zijn
+### UX verbeteren met JavaScript
