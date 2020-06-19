@@ -48,5 +48,12 @@ Mocht een gebruiker hierdoor in de flow belanden, kan het tourselectie scherm ui
 ### Progressive disclosure
 Door content pas te laten zien wanneer het relevant is zorg je ervoor dat mensen gefocust blijven op hetgeen wat belangrijk is op dat moment. Hoe wij dit toegepast hebben is op de ticket keuze. Je krijgt van tevoren een vraag of je in bezit bent van een kortingspas, als je deze aanvinkt krijg je pas de korting tickets te zien. Laat je deze dus uit krijg je enkel de reguliere tickets te zien. Op de huidige ticket straat van het Rijksmuseum krijg je direct al alles te zien waardoor de informatie wat overweldigend kan overkomen Op onze manier houd je de relevante info beschikbaar en de niet relevante data houdt je verborgen voor de gebruiker om de cognitieve lading te beperken. 
 
+## Conlusie
+Door genoeg onderzoek te hebben gedaan naar diverse oplossing en hoe deze toe te passen hebben we de flow met name voor de toetsenbord gebruikers verbeterd. Het was zeer leerzaam om deze diverse technieken te onderzoeken en te gebruiken in ons ontwerp. 
+Ook was het implementeren van ChronoJS een enorme aanwinst voor de UX, op deze manier kunnen gebruikers op een natuurlijke wijze een datum select. 
+
+Al met al kunnen we concluderen dat met een degelijk onderzoek je een website een enorme UX boost kan geven op gebied van accessibility.
+
+
 
 
